@@ -12,74 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Marocco">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <link rel="apple-touch-icon" href="marocco-icon.png">
-/* MENU LATERALE */
-.topbar{
-  display:flex;
-  align-items:center;
-  gap:15px;
-  margin-bottom:25px;
-}
-.menu-btn{
-  width:46px;
-  height:46px;
-  border:0;
-  border-radius:14px;
-  background:#102b55;
-  color:white;
-  font-size:25px;
-  cursor:pointer;
-}
-.drawer{
-  position:fixed;
-  inset:0;
-  z-index:999;
-  background:rgba(0,0,0,.45);
-  visibility:hidden;
-  opacity:0;
-  transition:.25s;
-}
-.drawer.open{
-  visibility:visible;
-  opacity:1;
-}
-.drawer-panel{
-  position:absolute;
-  top:0;
-  left:0;
-  bottom:0;
-  width:285px;
-  max-width:85%;
-  padding:55px 22px;
-  background:#0b2145;
-  color:white;
-  transform:translateX(-100%);
-  transition:.3s;
-}
-.drawer.open .drawer-panel{
-  transform:translateX(0);
-}
-.drawer-title{
-  font-size:23px;
-  font-weight:700;
-  margin-bottom:35px;
-}
-.drawer button{
-  display:block;
-  width:100%;
-  padding:17px 12px;
-  margin-bottom:8px;
-  border:0;
-  border-radius:12px;
-  background:transparent;
-  color:white;
-  text-align:left;
-  font-size:16px;
-}
-.drawer button:active,
-.drawer button:hover{
-  background:#193d70;
-}
-.tabs{display:none!important}<style>
+<style>
 :root{color-scheme:light dark;--bg:#fafaf8;--tx:#111;--mu:#8a8a85;--bd:#e8e8e4;--rd:#b3261e;--gr:#2e7d4f}
 @media(prefers-color-scheme:dark){:root{--bg:#0e0e0e;--tx:#ededea;--mu:#7d7d78;--bd:#242422;--rd:#e5776f;--gr:#6fc08f}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
@@ -117,24 +50,7 @@ input:focus,select:focus{border-bottom-color:var(--tx)}
 #toast.on{opacity:1}
 .tel{color:var(--tx);text-decoration:underline;text-underline-offset:3px}
 .hid{display:none}
-</style><link rel="stylesheet" href="marocco-theme.css"></head><body><div class="topbar">
-  <button class="menu-btn" id="openMenu">☰</button>
-  <strong>GESTION MAROC</strong>
-</div>
-
-<div class="drawer" id="drawer">
-  <div class="drawer-panel">
-    <div class="drawer-title">Gestion Maroc</div>
-
-    <button data-t="mov">▣ Movimenti</button>
-    <button data-t="rie">▥ Riepilogo</button>
-    <button data-t="cre">◉ Crediti</button>
-    <button data-t="for">▤ Fornitori</button>
-    <button data-t="dati">⚙ Dati e impostazioni</button>
-
-    <button id="closeMenu">✕ Chiudi menu</button>
-  </div>
-</div>
+</style><link rel="stylesheet" href="marocco-theme.css"></head><body>
 <div id="v-mov"></div><div id="v-rie" class="hid"></div><div id="v-cre" class="hid"></div><div id="v-for" class="hid"></div><div id="v-dati" class="hid"></div>
 <div id="toast"></div>
 <div class="tabs"><button data-t="mov" class="on">Movimenti</button><button data-t="rie">Riepilogo</button><button data-t="cre">Crediti</button><button data-t="for">Fornitori</button><button data-t="dati">Dati</button></div>
